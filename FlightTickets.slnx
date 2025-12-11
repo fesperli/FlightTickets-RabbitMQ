@@ -2,5 +2,6 @@
   <Project Path="FlightTickets.Models/FlightTickets.Models.csproj" />
   <Project Path="FlightTickets.OrderAPI/FlightTickets.OrderAPI.csproj" />
   <Project Path="FlightTickets.PaymentAPI/FlightTickets.PaymentAPI.csproj" />
+  <Project Path="FlightTickets.Tests/FlightTickets.Tests.csproj" Id="36acbd82-3fb3-42b6-964a-f16010a58184" />
   <Project Path="FlightTickets/FlightTickets.ConsumerAPI.csproj" />
 </Solution>

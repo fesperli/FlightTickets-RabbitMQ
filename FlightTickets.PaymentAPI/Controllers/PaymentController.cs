@@ -22,7 +22,7 @@ namespace FlightTickets.PaymentAPI.Controllers
             {
                 _logger.LogInformation("Processing ticket request");
                 await _paymentService.GetTicketsFromQueueAsync();
-                return Ok("Ticket request processed successfully");
+                return Ok();
             }
             catch (Exception ex)
             {
